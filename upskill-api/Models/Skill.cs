@@ -1,0 +1,8 @@
+namespace UpskillApi.Models;
+
+public class Skill
+{
+    public int Id { get; set; }
+    public string Name { get; set; } = null!;
+    public List<User> Users { get; set; } = new();
+}
